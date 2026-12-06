@@ -52,7 +52,9 @@ So bekommt man ihn zum Laufen:
 
 ### Schaltdiagramm des Tasters
 
-![Diagramm](./button-diagram.avif)
+![Anschlüsse des Tasters](./button-pins.avif)
+
+![Schaltdiagramm](./schaltdiagramm.svg)
 
 Der Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom einfach durch den Taster hindurch ohne geschalten zu werden. Um etwas zu schalten gehen also nur diagonale Verbindungen (A <-> C oder B <-> D), oder U-Verbindungen (A <-> B und C <-> D).
 
