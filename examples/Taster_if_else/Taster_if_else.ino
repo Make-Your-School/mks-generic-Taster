@@ -1,3 +1,6 @@
+// Beispiel um einen Taster mit if / else abzufragen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Der digitale Pin des Schalters
 const int pinTaster = 4;
 
