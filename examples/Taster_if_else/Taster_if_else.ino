@@ -12,7 +12,7 @@ void setup() {
     pinMode(pinTaster, INPUT_PULLUP);
 
     // Starte die serielle Verbindung
-    Serial.begin(9600);
+    Serial.begin(115200);
 }
 
 void loop(){
