@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Taster_if_else.ino");
+    Serial.println("Taster-if_else.ino");
 
     // schalte den eingebauten Pull-up Widerstand ein
     pinMode(tasterPin, INPUT_PULLUP);

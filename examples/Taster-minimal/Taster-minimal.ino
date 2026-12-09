@@ -13,7 +13,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Taster_minimal.ino");
+    Serial.println("Taster-minimal.ino");
 
     pinMode(tasterPin, INPUT_PULLUP);
 }
