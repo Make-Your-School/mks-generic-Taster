@@ -1,5 +1,6 @@
 // Beispiel um einen Taster mit if / else abzufragen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-Taster
 
 // Pin, an dem der Taster angeschlossen ist
 const int tasterPin = 4;

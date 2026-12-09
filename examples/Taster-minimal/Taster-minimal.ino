@@ -1,5 +1,6 @@
 // minimal Beispiel um einen Taster abzufragen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-Taster
 
 const int tasterPin = 4;
 
